@@ -51,12 +51,12 @@ N/A
 
 # Group Overview
 * Tanmay Kothale
-Role: Embedded Firmware Engineer
+  * Role: Embedded Firmware Engineer
  Email: tanmay.kothale@colorado.edu
-Varun Mehta
+* Varun Mehta
 Role: Embedded Firmware Engineer
 Email: varun.mehta@colorado.edu
-Amey Dashaputre
+* Amey Dashaputre
 Role: Embedded Firmware Engineer
 Email: amey.dashaputre@colorado.edu
 

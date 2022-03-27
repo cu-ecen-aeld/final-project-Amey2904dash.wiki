@@ -15,6 +15,7 @@ Our goal is to create a working prototype of a Smart Classroom which mainly empl
 * Learn more about multithreading systems and implement a system with multiple tasks which can occur simultaneously using POSIX API’s. 
 
 ## Bock Diagram
+![Block Diagram](https://github.com/cu-ecen-aeld/final-project-Amey2904dash/blob/main/wiki_images/Block%20Diagram.png)
 
 # Target Build System
 We will be using Buildroot on both server & client side.

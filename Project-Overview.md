@@ -52,17 +52,14 @@ N/A
 # Group Overview
 * Tanmay Kothale
   * Role: Embedded Firmware Engineer
- Email: tanmay.kothale@colorado.edu
+  * Email: tanmay.kothale@colorado.edu
 * Varun Mehta
-Role: Embedded Firmware Engineer
-Email: varun.mehta@colorado.edu
+  * Role: Embedded Firmware Engineer
+  * Email: varun.mehta@colorado.edu
 * Amey Dashaputre
-Role: Embedded Firmware Engineer
-Email: amey.dashaputre@colorado.edu
+  * Role: Embedded Firmware Engineer
+  * Email: amey.dashaputre@colorado.edu
 
-## Team project members:
-
-TBD
 
 # Schedule Page
-TBD
+Click [here](https://github.com/cu-ecen-aeld/final-project-Amey2904dash/wiki/Final-Project-Schedule-Page) to refer the Project Schedule page.

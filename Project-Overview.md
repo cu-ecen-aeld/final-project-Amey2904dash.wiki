@@ -16,7 +16,6 @@ Our goal is to create a working prototype of a Smart Classroom which mainly empl
 
 ## Bock Diagram
 
-![BC](C:\Users\amey2\OneDrive\Pictures\Camera Roll\A)
 # Target Build System
 We will be using Buildroot on both server & client side.
 ## Stretched Goal

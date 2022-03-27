@@ -15,12 +15,13 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :x:   				| Tanmay              | [Yocto Environment Setup](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1) |
-| Sprint 1     | :x: 			    | Varun              | [Package XYZ1 Addition](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
-| Sprint 1     | :x:                | Amey              | [DansAESDAwesomeApp initial implementation](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/3) |
-| Sprint 2     | :x:        		| Tanmay              | [Add feature XYZ2 to DansAESDAwesomeApp](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/4) |
-| Sprint 2     | :x:        		| Varun              | [DansAESDAwesomeApp Integration with project XYZ1 ](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/5) |
-| Sprint 2     | :x:        		| Amey              | [DansAESDAwesomeApp Integration with project XYZ1 ](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/5) |
-| Sprint 3     | :x:       			| Tanmay              | [DansAESDAwesomeApp add feature XYZ3](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/6) |
-| Sprint 3     | :x:        		| Varun              | [DansAESDAwesomeApp add feature XYZ3](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/6) |
-| Sprint 3     | :x:        		| Amey              | [DansAESDAwesomeApp add feature XYZ3](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/6) |
+| Sprint 1     | :x:   				| Tanmay              | [Server Buildroot bringup on RaspberryPi](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1) |
+| Sprint 1     | :x: 			    | Varun              | [Client Buildroot bringup on RaspberryPi](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
+| Sprint 1     | :x:                | Amey              | [Socket communication between client and server](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/3) |
+| Sprint 2     | :x:        		| Tanmay              | [Camera interfacing with OpenCV for facial recognition basic implementation](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/4) |
+| Sprint 2     | :x:        		| Varun              | [I2C Driver implementation for temperature sensor on Server Side ](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/5) |
+| Sprint 2     | :x:        		| Amey              | [GPIO Driver implementation for LCD display on Client Side ](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/5) |
+| Sprint 3     | :x:       			| Tanmay              | [Final implementation for facial recognition system using predefined database](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/6) |
+| Sprint 3     | :x:        		| Varun              | [BlueZ stack implementation](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/6) |
+| Sprint 3     | :x:        		| Amey              | [Implementation of multithreading for task execution](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/6) |
+| Sprint 3     | :x:        		| Tanmay, Varun, Amey              | [Final integration and testingn](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/6) |

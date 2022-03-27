@@ -14,6 +14,8 @@ Our goal is to create a working prototype of a Smart Classroom which mainly empl
 * Learn more about Bluetooth stack and implement a simple Bluetooth LE application.
 * Learn more about multithreading systems and implement a system with multiple tasks which can occur simultaneously using POSIX API’s. 
 
+## Bock Diagram
+![Block Diagram](https://drive.google.com/drive/folders/1zq9XDAq2IP1KWSXbeR3ypVPg6bS2fWK0)
 # Target Build System
 We will be using Buildroot on both server & client side.
 ## Stretched Goal

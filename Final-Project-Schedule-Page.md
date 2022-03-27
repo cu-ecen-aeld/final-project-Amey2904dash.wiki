@@ -1,6 +1,3 @@
-## Helpful markdown links:
-[organizing-information-with-tables](https://help.github.com/en/articles/organizing-information-with-tables)
-
 ## Status Icons
 Please use these status icons for the status column:
 

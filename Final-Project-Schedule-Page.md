@@ -24,4 +24,4 @@ Please use these status icons for the status column:
 | Sprint 3     | :x:       			| Tanmay              | Final implementation for facial recognition system using predefined database|
 | Sprint 3     | :x:        		| Varun              | BlueZ stack implementation |
 | Sprint 3     | :x:        		| Amey              | Implementation of multithreading for task execution |
-| Sprint 3     | :x:        		| Tanmay, Varun, Amey              | Final integration and testingn |
+| Sprint 4     | :x:        		| Tanmay, Varun, Amey              | Final integration and testingn |

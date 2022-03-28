@@ -61,14 +61,12 @@ N/A
   * Final integration and testing
 
 * Varun Mehta ( Role: Embedded Firmware Engineer )
-  * Role: Embedded Firmware Engineer
   * Client Buildroot bringup on RaspberryPi
   * I2C Driver implementation for temperature sensor on Server Side
   * BlueZ stack implementation
   * Final integration and testing
 
 * Amey Dashaputre ( Role: Embedded Firmware Engineer )
-  * Role: Embedded Firmware Engineer
   * Socket communication between client and server
   * GPIO Driver implementation for LCD display on Client Side
   * Implementation of multithreading for task execution

@@ -48,9 +48,9 @@ We will try to implement Yocto on the client side if the basic implementation of
 N/A
 
 # Source Code Organization
-* [Buildroot Repository for server will be hosted at](https://github.com/cu-ecen-aeld/final-project-tanmay-mk)
-* [Buildroot Repository for Client will be hosted at](https://github.com/cu-ecen-aeld/final-project-varun2506.git)
-* [Application Source Code will be hosted at](https://github.com/cu-ecen-aeld/final-project-Amey2904dash.git)
+* Buildroot Repository for server will be hosted at [Tanmay's Repository](https://github.com/cu-ecen-aeld/final-project-tanmay-mk)
+* Buildroot Repository for Client will be hosted at [Varun's Repository](https://github.com/cu-ecen-aeld/final-project-varun2506.git)
+* Application Source Code will be hosted at [Amey's Repository](https://github.com/cu-ecen-aeld/final-project-Amey2904dash.git)
 
 # Group Overview
 * Tanmay Kothale

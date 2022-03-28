@@ -53,8 +53,13 @@ N/A
 * Application Source Code will be hosted at [Amey's Repository](https://github.com/cu-ecen-aeld/final-project-Amey2904dash.git)
 
 # Group Overview
+## Team project members:
 * Tanmay Kothale
   * Role: Embedded Firmware Engineer
+  * Server Buildroot bringup on RaspberryPi
+  * Camera interfacing with OpenCV for facial recognition basic implementation
+  * Final implementation for facial recognition system using predefined database
+  * Final integration and testing
   * Email: tanmay.kothale@colorado.edu
 * Varun Mehta
   * Role: Embedded Firmware Engineer

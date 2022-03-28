@@ -54,16 +54,15 @@ N/A
 
 # Group Overview
 ## Team project members:
-* Tanmay Kothale
-  * Role: Embedded Firmware Engineer
+* Tanmay Kothale ( Role: Embedded Firmware Engineer )
   * Server Buildroot bringup on RaspberryPi
   * Camera interfacing with OpenCV for facial recognition basic implementation
   * Final implementation for facial recognition system using predefined database
   * Final integration and testing
-* Varun Mehta
+* Varun Mehta ( Role: Embedded Firmware Engineer )
   * Role: Embedded Firmware Engineer
 
-* Amey Dashaputre
+* Amey Dashaputre ( Role: Embedded Firmware Engineer )
   * Role: Embedded Firmware Engineer
 
 

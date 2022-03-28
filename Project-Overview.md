@@ -60,13 +60,12 @@ N/A
   * Camera interfacing with OpenCV for facial recognition basic implementation
   * Final implementation for facial recognition system using predefined database
   * Final integration and testing
-  * Email: tanmay.kothale@colorado.edu
 * Varun Mehta
   * Role: Embedded Firmware Engineer
-  * Email: varun.mehta@colorado.edu
+
 * Amey Dashaputre
   * Role: Embedded Firmware Engineer
-  * Email: amey.dashaputre@colorado.edu
+
 
 
 # Schedule Page

@@ -12,8 +12,8 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :x:   				| Tanmay              | [Server Buildroot bringup on RaspberryPi](https://github.com/cu-ecen-aeld/final-project-Amey2904dash/issues/1) |
-| Sprint 1     | :x: 			    | Varun              | [Client Buildroot bringup on RaspberryPi](https://github.com/cu-ecen-aeld/final-project-Amey2904dash/issues/3) |
+| Sprint 1     | :heavy_plus_sign:   				| Tanmay              | [Server Buildroot bringup on RaspberryPi](https://github.com/cu-ecen-aeld/final-project-Amey2904dash/issues/1) |
+| Sprint 1     | :heavy_plus_sign: 			    | Varun              | [Client Buildroot bringup on RaspberryPi](https://github.com/cu-ecen-aeld/final-project-Amey2904dash/issues/3) |
 | Sprint 1     | :x:                | Amey              | [Socket communication between client and server](https://github.com/cu-ecen-aeld/final-project-Amey2904dash/issues/2) |
 | Sprint 2     | :x:        		| Tanmay              | Camera interfacing with OpenCV for facial recognition basic implementation |
 | Sprint 2     | :x:        		| Varun              | I2C Driver implementation for temperature sensor on Server Side |

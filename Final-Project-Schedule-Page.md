@@ -18,7 +18,7 @@ Please use these status icons for the status column:
 | Sprint 2     | :heavy_check_mark:        		| Tanmay              | [Camera interfacing with OpenCV for facial recognition basic implementation](https://github.com/cu-ecen-aeld/final-project-Amey2904dash/issues/4) |
 | Sprint 2     | :heavy_check_mark:        		| Varun              | [I2C Driver implementation for temperature sensor on Server Side](https://github.com/cu-ecen-aeld/final-project-Amey2904dash/issues/6) |
 | Sprint 2     | :heavy_check_mark:        		| Amey              | [GPIO Driver implementation for LCD display on Client Side](https://github.com/cu-ecen-aeld/final-project-Amey2904dash/issues/5) |
-| Sprint 3     | :heavy_plus_sign:       			| Tanmay              | [Final implementation for facial recognition system using predefined database](https://github.com/cu-ecen-aeld/final-project-Amey2904dash/issues/8)|
+| Sprint 3     | :heavy_check_mark:       			| Tanmay              | [Final implementation for facial recognition system using predefined database](https://github.com/cu-ecen-aeld/final-project-Amey2904dash/issues/8)|
 | Sprint 3     | :heavy_check_mark:        		| Varun              | [BlueZ stack implementation](https://github.com/cu-ecen-aeld/final-project-Amey2904dash/issues/9) |
 | Sprint 3     | :heavy_check_mark:	| Amey              | [Implementation of multithreading for task execution](https://github.com/cu-ecen-aeld/final-project-Amey2904dash/issues/11) |
 | Sprint 4     | :heavy_plus_sign:        		| Tanmay, Varun, Amey              | [Final integration and testing](https://github.com/cu-ecen-aeld/final-project-Amey2904dash/issues/12) |

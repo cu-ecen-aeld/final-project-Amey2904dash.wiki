@@ -1,6 +1,6 @@
 # Overview
 
-This page provide's an overview of Tanmay Kothale's contribution to the AESD Final Project - Smart Classroom
+This page provides an overview of Tanmay Kothale's contribution to the AESD Final Project - Smart Classroom
 
 # Video Outline
 

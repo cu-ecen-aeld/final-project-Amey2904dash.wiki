@@ -4,7 +4,7 @@ This page provides an overview of Amey Dashaputre's contribution to the AESD Fin
 
 # Video Outline
 
-See [video.](https://drive.google.com/file/d/10UupqmyhNajumrjONE_2I4ga74vIEW4q/view?usp=sharing)
+See [video](https://drive.google.com/file/d/10UupqmyhNajumrjONE_2I4ga74vIEW4q/view?usp=sharing)
 
 The video demonstrates:
 

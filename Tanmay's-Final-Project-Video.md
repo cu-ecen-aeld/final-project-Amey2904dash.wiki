@@ -25,3 +25,4 @@ My most difficult challenge when implementing this project were:
 
 * Working of Embedded Linux software on a lower level.
 * Installing required packages to create a custom OS for an embedded application. 
+* Open source resources such as OpenCV, Buildroot. 

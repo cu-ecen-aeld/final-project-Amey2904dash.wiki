@@ -11,6 +11,8 @@ The video demonstrates:
 * Buildroot bringup on Client board (Raspberry Pi 3b+) and enabling SSH functionality to the board.
 * Creating a simple facial recognition application on Userspace (for testing) and Buildroot environment. 
 * Verified output of facial recognition application.
+* Entire working of facial recognition application. 
+* Person's name being displayed on 16x4 LCD display.
 
 # Challenges
 

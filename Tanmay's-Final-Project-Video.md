@@ -4,23 +4,23 @@ This page provide's an overview of Tanmay Kothale's contribution to the AESD Fin
 
 # Video Outline
 
-See <TODO: insert link to video>
+See [video.](https://drive.google.com/file/d/1acbKiPMa8PgEMmESSQp2tgNVC_MehEut/view?usp=sharing)
 
 The video demonstrates:
 
-* Setup of widget X
-* Connect to widget X using widget Y
-* Show feature Z of Widget X
+* Buildroot bringup on Client board (Raspberry Pi 3b+) and enabling SSH functionality to the board.
+* Creating a simple facial recognition application on Userspace (for testing) and Buildroot environment. 
+* Verified output of facial recognition application.
 
 # Challenges
 
 My most difficult challenge when implementing this project were:
 
-* Challenge 1
-* Challenge 2
+* Installing facial recognition libraries which had few python packages as dependencies on Buildroot. 
+* Getting our facial recognition application code to run on buildroot. 
 
 # Lessons Learned
 
-* Lesson 1
-* Lesson 2
+* Working of Embedded Linux software on a lower level.
+* Installing required packages to create a custom OS for an embedded application. 
 
